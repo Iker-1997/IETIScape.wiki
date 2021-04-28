@@ -1,4 +1,4 @@
-**BACKLOG 20h** 
+**BACKLOG 25h** 
 
 - Crear app con Laravel y repositorio en Github **(1h)**
 - Diseñar wireframes y diagrama de flujo del juego **(5h)**
