@@ -1,5 +1,3 @@
-Welcome to the IETIScape wiki!
-
 **BACKLOG 20h** 
 
 - Crear app con Laravel y repositorio en Github (1h)
