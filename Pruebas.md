@@ -8,7 +8,13 @@
   
 ### PRUEBA 2:
     
-* Delante del despacho habrá un felpudo con letras y números. En él deberán encontrar las coordenadas con la ayuda del otro compañero/a (uno tiene las Norte y el otro las Oeste). El felpudo tiene una etiqueta que nos ayuda a ordenar los números según grados, segundos y minutos (º ' '' N, º ' '' W).
+* Delante del despacho habrá un felpudo con letras y números. En él deberán encontrar las coordenadas con la ayuda del otro compañero/a (uno tiene las Norte y el otro las Oeste/Este). El felpudo tiene una etiqueta que nos ayuda a ordenar los números según grados, segundos y minutos (º ' '' N, º ' '' W).
+
+28°27′20″ N, 80°31′40″ W
+
+5°11′4″ N, 52°45′45″ W
+
+51°23′22″N 30°05′57″E 
 
 > Pista 1: ¿Habéis visto la etiqueta del felpudo?
 
@@ -36,16 +42,16 @@
     
 * Se podrán ver en el espejo unas series de números y/o letras que deberán de completar. Al lado del espejo hay una mini ayuda, pero es para la serie del lado contrario.  
 
-> Pista serie 1: Al cuadrado. 
+> Serie 1: 1 4 9 16... Ayuda visual: n (elevado a 2) | Pista: Al cuadrado.  
 
-> Pista serie 2: Suma de anteriores.  
+> Serie 2: 0 1 1 2 3 5 8... Ayuda visual: Xn = X(n-1) + X(n+2) | Pista: Suma de anteriores.  
 
-> Pista serie 3: Prueba de sumar números.
+> Serie 3: 2 1 3  7 4 11  4 3... Ayuda visual: NO += | Pista: Prueba de sumar números.
 
-> Pista serie 4: Fíjate en la pregunta.
+> Serie 4: ¿CÓMO SIGUE LA SERIE? C S L... Ayuda visual: ? | Pista: Fíjate en la pregunta.
 
-> Pista serie 5: Di cuántos números hay.
+> Serie 5: 1 11 21 1211 111221... Ayuda visual: DESCRIBE | Pista: Di cuántos números hay.
 
-> Pista serie 6: Del uno al seis.
+> Serie 6: I I I I I I I V V V... Ayuda visual: 1, 2, 3... | Pista serie 6: Del uno al seis.
 
 
