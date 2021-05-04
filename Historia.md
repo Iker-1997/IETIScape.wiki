@@ -6,7 +6,7 @@ _**Mundo paralelo**: nada más entrar, te encuentras con un interior oscuro, las
 
 _Cuando llegas a la sala de actos, te encuentras con una sala vacía. No hay alumnos, ni profesor... Y vuestro amigo/a no ha llegado todavía. No sabes qué hacer y decides ponerte en contacto con Django/Java para saber dónde está. Comentáis que los dos estáis en la sala de actos, pero... ¿Cómo podía ser eso posible si la única persona que había allí eras tú?_
 
-**PRUEBA 1:**
+**PRUEBA 1**
 
 _Estáis muy confusos pero, aún así, decidís ir en busca del profesor a su departamento y ver por qué no hay nadie en el lugar del examen._
 
@@ -16,7 +16,7 @@ _-Django: Yo todo lo veo muy normal. Pero no entiendo por qué sigo sin verte._
 
 _Cuando llegas te encuentras con la puerta cerrada. Seguro que hay alguna forma de abrirla._
 
-**PRUEBA 2:**
+**PRUEBA 2**
 
 _Conseguís entrar, pero el profesor no está. El despacho está algo desordenado, como si alguien hubiese salido con prisa de allí. Pensáis en ir a otro lugar, pero hay algo extraño en esa habitación._
 
@@ -26,11 +26,11 @@ _-Django: ¿Algo? Yo solamente lo veo desordenado._
 
 _Es posible que por aquí encontréis alguna forma de ayudar a Java a encontrar lo que falta._
 
-**PRUEBA 3:**
+**PRUEBA 3**
 
 _Conseguís avanzar y dejáis atrás el departamento. En algún punto del instituto tenéis que poder encontraros, pero ¿dónde? Veis que hay un mapa en el pasillo y es posible que haya algún tipo de indicación en él._
 
-**PRUEBA 4:**
+**PRUEBA 4**
 
 _Las señales os hacen dirigiros a uno de los lavabos. Una vez allí miráis alrededor y os posicionáis frente a los espejos. No os imagináis lo que iba a pasar a continuación._
 
@@ -41,7 +41,7 @@ _-Django: ¡Dios mío, Java! ¿Qué haces ahí dentro?_
 _Por fin os encontráis. Os veis los dos en cada uno de los dos lados del espejo, pero no podéis atravesarlo._
 _¿Es posible que esas marcas en el espejo os ayuden?_
 
-**PRUEBA 5:**
+**PRUEBA 5**
 
 _¡ENHORABUENA! Habéis conseguido juntaros, ¡por fin!_
 
