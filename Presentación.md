@@ -14,7 +14,7 @@ Llegamos obtener 138 respuestas de las que conseguimos sacar la siguiente conclu
 - Que se pudiese jugar de manera cooperativa, preferiblemente.
 - Que tuviese una duración de 60 minutos, aproximadamente.
 
-Pues bien, después de recoger toda la información, ha acabado surgiendo la siguiente historia: [Ver historia](https://github.com/Iker-1997/IETIScape/wiki/Historia)
+Pues bien, después de recoger toda la información, ha acabado surgiendo la siguiente historia: ¡ATENCIÓN, PUEDE CONTENER SPOILER! [Ver historia](https://github.com/Iker-1997/IETIScape/wiki/Historia)
 
 A continuación os presentamos cómo se desenvolupa el flujo del juego:
 
