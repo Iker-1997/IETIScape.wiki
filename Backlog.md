@@ -11,27 +11,27 @@
 - Crear vista del primer escenario: los dos personajes están dentro y se encuentran con sus respectivas situaciones, botón que lleve a la primera prueba (sala de actos) **(2h)**
 
 **Sprint 2 - 38h** 
-- Mochila (5h)
-- Crear vista de las 5 pruebas a modo "esqueleto" (4h)
-- Insertar en la base de datos textos de la historia, pistas y soluciones (3h)
-- PRUEBA 2: Crear imagen felpudo con coordenadas (2h)
-- PRUEBA 5: Crear imagen espejos con las series (3h)
-- PRUEBA 4: Editar mapa, dividiéndolo por partes y añadiendo símbolos repartidos (x3) y otros 3 modificando con indicaciones (3h)
-- Insertar en la base de datos las imágenes (5h)
-- Investigar sobre el generador de url e implementarlo (7h)
+- Mochila **(5h)**
+- Crear vista de las 5 pruebas a modo "esqueleto" **(4h)**
+- Insertar en la base de datos textos de la historia, pistas y soluciones **(3h)**
+- PRUEBA 2: Crear imagen felpudo con coordenadas **(2h)**
+- PRUEBA 5: Crear imagen espejos con las series **(3h)**
+- PRUEBA 4: Editar mapa, dividiéndolo por partes y añadiendo símbolos repartidos (x3) y otros 3 modificando con indicaciones **(3h)**
+- Insertar en la base de datos las imágenes **(5h)**
+- Investigar sobre el generador de url e implementarlo **(7h)**
 
 **Sprint 3 - 65h** 
 
-- Añadir login y registro de Laravel (4h)
-- Crear comando rápido para introducir datos en la base de datos (2h)
-- Crear json con los datos de las vistas e introducirlos en la base de datos (4h)
-- Implementar funcionalidad para conectar a dos usuarios (10h)
-- Randomizar las pantallas de cada fase/prueba (4h)
-- Subir proyecto a producción (2h)
-- Crear base de datos en el servidor de AWS (5h)
-- Preparar documentación en la wiki de Github y en pdf (6h)
-- Preparar la presentación (8h)
-- Mochila (20h)
+- Añadir login y registro de Laravel **(4h)**
+- Crear comando rápido para introducir datos en la base de datos **(2h)**
+- Crear json con los datos de las vistas e introducirlos en la base de datos **(4h)**
+- Implementar funcionalidad para conectar a dos usuarios **(10h)**
+- Randomizar las pantallas de cada fase/prueba **(4h)**
+- Subir proyecto a producción **(2h)**
+- Crear base de datos en el servidor de AWS **(5h)**
+- Preparar documentación en la wiki de Github y en pdf **(6h)**
+- Preparar la presentación **(8h)**
+- Mochila **(20h)**
 
 **Líneas futuras** 
 
