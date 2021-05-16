@@ -45,4 +45,4 @@ _¿Es posible que esas marcas en el espejo os ayuden?_
 
 _¡ENHORABUENA! Habéis conseguido juntaros, ¡por fin!_
 
-_La extraña y fría realidad en la que se encontraba Java era un portal que se creo hace muchos años después de un desastre tecnológico en el centro a través del espejo. De ahí que todo lo que había en ese lado se viese del revés. Se había vuelto a abrir y por eso Django tampoco encontraba a nadie desde su lado. Habían desalojado el centro y no os había llegado el comunicado de la dirección. Gracias a vosotros, se ha podido volver a cerrar y tener otra vez a Java de vuelta."_
+_La extraña y fría realidad en la que se encontraba Java era un portal que se creo hace muchos años después de un desastre tecnológico en el centro a través del espejo. De ahí que todo lo que había en ese lado se viese del revés. Se había vuelto a abrir y por eso Django tampoco encontraba a nadie desde su lado. Habían desalojado el centro y no os había llegado el comunicado de la dirección. Gracias a vosotros, se ha podido volver a cerrar el y tener otra vez a Java de vuelta."_
