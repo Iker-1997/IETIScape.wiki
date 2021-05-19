@@ -21,11 +21,19 @@ Obtuvimos 138 respuestas de las que conseguimos sacar la siguiente conclusión:
 - Preferiblemente la mayoría eligió poder jugar de manera cooperativa.
 - Y, por último, que tuviese una duración de 60 minutos, aproximadamente.
 
+## Historia
+
 Pues bien, después de recoger toda la información y acabar de encajarlo todo, ha acabado surgiendo la siguiente historia: ¡ATENCIÓN, PUEDE CONTENER SPOILER! [Ver historia](https://github.com/Iker-1997/IETIScape/wiki/%5BSPOILER%5D-Historia)
+
+## Pruebas
 
 Después de crear la historia, era el momento de pensar bien las pruebas y enlazarlas para cada personajes: ¡ATENCIÓN, PUEDE CONTENER SPOILER! [Ver historia](https://github.com/Iker-1997/IETIScape/wiki/%5BSPOILER%5D-Pruebas).
 
+## Backlog
+
 Aquí tenemos nuestro [backlog](https://github.com/Iker-1997/IETIScape/wiki/Backlog), aunque es posible que haya sufrido alguna modificación durante el proyecto.
+
+## Wireframes
 
 En los siguientes enlaces podréis acceder a los [wireframes y diagrama de la base de datos.](https://github.com/Iker-1997/IETIScape/wiki/Wireframes-&-Database).
 
