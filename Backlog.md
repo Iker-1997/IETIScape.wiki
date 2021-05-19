@@ -37,12 +37,12 @@
 
 Estas son algunas de las funcionalidades que no hemos podido llegar a implementar y otras que nos han ido surgiendo durante el testeo que quedarían como lineas futuras.
 
-    • Añadir reconocimiento de web cam para que los jugadores puedan hacerse una foto al finalizar el juego.
-    • Añadir un contador (limitándolo en caso de que hubiese un tiempo máximo de juego) 
-    • Hacer conexión de usuarios mediante enlace o código de invitación, evitando el registro de usuarios para hacerlo más “user friendly”.
-    • Añadir más itinerarios.
-    • Añadir paginación al ranking y barra de filtrado para buscar tu equipo.
-    • Crear un juego con historia circular, pudiendo retroceder o avanzar según convenga.
-    • Generar aleatoriedad en las pruebas, además de en los caminos a seguir.
-    • Controlar que si un usuario ya ha iniciado la sesión, al final de la partida, se le elimine el rol y así poder controlar que se destruya la sesión y no pueda volver a entrar por url a la partida anterior.
-    • Diseño web responsive para móvil y tablet.
+• Añadir reconocimiento de web cam para que los jugadores puedan hacerse una foto al finalizar el juego.
+• Añadir un contador (limitándolo en caso de que hubiese un tiempo máximo de juego) 
+• Hacer conexión de usuarios mediante enlace o código de invitación, evitando el registro de usuarios para hacerlo más “user friendly”.
+• Añadir más itinerarios.
+• Añadir paginación al ranking y barra de filtrado para buscar tu equipo.
+• Crear un juego con historia circular, pudiendo retroceder o avanzar según convenga.
+• Generar aleatoriedad en las pruebas, además de en los caminos a seguir.
+• Controlar que si un usuario ya ha iniciado la sesión, al final de la partida, se le elimine el rol y así poder controlar que se destruya la sesión y no pueda volver a entrar por url a la partida anterior.
+• Diseño web responsive para móvil y tablet.
