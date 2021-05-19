@@ -1,4 +1,4 @@
-Bienvenidos a la Wiki del IETI Escap Room!
+Bienvenidos a la Wiki del IETI Escape Room!
 
 Cuando llegó la hora de pensar en el crédito de síntesis, se nos pasaron varias ideas por la cabeza. Después de descartar alguna de ellas, se nos ocurrió que estaría bien para un proyecto así, realizar algo que fuera entretenido tanto a la hora de la ejecución como después durante su uso. Retrocedimos un poco en el tiempo, a los meses de cuarentena, cuando tuvimos que mantener la mente distraída para no sentirnos agobiados y hacer que el tiempo que permaneciésemos en casa se hiciese más llevadero. Es aquí cuando pensamos en crear un escape room virtual.
 Ambos habíamos realizado alguno de estos juegos de forma real e incluso, durante este confinamiento, alguno que otro de forma online.
