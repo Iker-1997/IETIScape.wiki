@@ -13,7 +13,7 @@ Las preguntas giraban en torno a los conocimientos que los/las participantes ten
 que más les llamaba la atención jugar (candados, puzzles o rompecabezas, jeroglíficos, problemas matemáticos, mensajes secretos, elementos ocultos…).
 Obtuvimos un total de 138 respuestas de las cuales conseguimos extraer las siguientes conclusiones:
 
-[Ver encuesta](https://forms.gle/9GyeCxPfu9prZ6W9A)
+[Ver encuesta en Google Forms](https://forms.gle/9GyeCxPfu9prZ6W9A)
 
 Obtuvimos 138 respuestas de las que conseguimos sacar la siguiente conclusión:
 - El género de la historia tenía que ser de misterio.
