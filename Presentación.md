@@ -33,7 +33,11 @@ Después de crear la historia, era el momento de pensar bien las pruebas y enlaz
 
 Aquí tenemos nuestro [backlog](https://github.com/Iker-1997/IETIScape/wiki/Backlog), aunque es posible que haya sufrido alguna modificación durante el proyecto.
 
-## Wireframes
+## Manual técnico
+
+En el "[Readme](https://github.com/Iker-1997/IETIScape#readme)" del proyecto se puede ver los pasos a seguir para descargarse y poner en marcha el proyecto en local, así como también las tecnologías usadas.
+
+## Wireframes y base de datos
 
 En los siguientes enlaces podréis acceder a los [wireframes y diagrama de la base de datos.](https://github.com/Iker-1997/IETIScape/wiki/Wireframes-&-Database).
 
