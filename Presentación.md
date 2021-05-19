@@ -27,7 +27,7 @@ Pues bien, después de recoger toda la información y acabar de encajarlo todo, 
 
 ## Pruebas
 
-Después de crear la historia, era el momento de pensar bien las pruebas y enlazarlas para cada personajes: ¡ATENCIÓN, PUEDE CONTENER SPOILER! [Ver historia](https://github.com/Iker-1997/IETIScape/wiki/%5BSPOILER%5D-Pruebas).
+Después de crear la historia, era el momento de pensar bien las pruebas y enlazarlas para cada personajes: ¡ATENCIÓN, PUEDE CONTENER SPOILER! [Ver pruebas](https://github.com/Iker-1997/IETIScape/wiki/%5BSPOILER%5D-Pruebas).
 
 ## Backlog
 
