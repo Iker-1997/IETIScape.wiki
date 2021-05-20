@@ -45,6 +45,6 @@ En los siguientes enlaces podréis acceder a los [wireframes y diagrama de la ba
 
 A continuación os presentamos cómo se desarrolla el flujo del juego:
 
-![Flujo_Escape1](https://github.com/Iker-1997/IETIScape/blob/dev-silvia/documentation/Flujo_Escape1.png)
+![Flujo_Escape1](https://github.com/Iker-1997/IETIScape/blob/master/documentation/Flujo_Escape1.png)
 
-![Flujo_Escape2](https://github.com/Iker-1997/IETIScape/blob/dev-silvia/documentation/Flujo_Escape2.png)
+![Flujo_Escape2](https://github.com/Iker-1997/IETIScape/blob/master/documentation/Flujo_Escape2.png)
